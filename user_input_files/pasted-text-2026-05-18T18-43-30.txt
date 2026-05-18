@@ -1,0 +1,322 @@
+Crée une landing page longue (single-page conversion tunnel) en HTML/CSS/JS
+vanilla, tout dans un seul fichier, responsive mobile-first, poids < 500 Ko.
+
+Palette : bleu marine (#0D1B2A), blanc cassé (#F8F5F0), or (#C9A84C).
+Police : Poppins (Google Fonts). Animations : fade-in au scroll, légères.
+Aucun autoplay vidéo. Aucune dépendance framework lourd.
+Code commenté en français, facile à modifier.
+
+Contexte marché : Pointe-Noire / Brazzaville, Congo-Brazzaville.
+Paiement Mobile Money (Airtel/MTN). Closing sur WhatsApp. Prix en FCFA.
+Marque : Coach Alvine YOKA — Méthode ARC (Actions · Résultats · Croissance)
+Tagline : "Ton succès commence aujourd'hui — pas demain."
+
+═══════════════════════════════════════════════════════════════
+SÉQUENCE TUNNEL — 10 SECTIONS DANS CET ORDRE EXACT
+Chaque section a un objectif psychologique. Respecte l'ordre.
+═══════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1 — ACCROCHE (Objectif : stopper le scroll, créer l'identification)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : plein écran (100vh), fond bleu marine, texte blanc et or.
+Barre de progression fine dorée en haut de page (scroll indicator).
+
+Contenu :
+→ Badge discret en haut : "Méthode ARC · Testé à Pointe-Noire"
+→ H1 (grand, gras) : titre qui nomme EXACTEMENT qui est visé
+   Exemple de ton : "Salarié, mère de famille, entrepreneur :
+   tu mérites plus qu'un seul salaire."
+→ Sous-titre (1 ligne) : nommer le résultat promis + délai crédible
+   Exemple : "Découvre le système que des Congolais utilisent
+   pour générer 150 000 à 400 000 FCFA supplémentaires par mois."
+→ Micro-preuve sous le sous-titre (petite police, italique) :
+   "Guide gratuit · Reçu sur WhatsApp en 60 secondes"
+→ 1 seul bouton CTA doré :
+   "Je veux mon plan de revenus complémentaires →"
+   Au clic : scroll doux vers Section 9 (formulaire WhatsApp)
+→ Flèche animée vers le bas pour inviter à scroller
+
+Règle : ZÉRO menu de navigation. ZÉRO lien sortant. Un seul choix.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2 — MIROIR DE LA DOULEUR
+(Objectif : le visiteur doit penser "c'est exactement ma vie")
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond blanc cassé. 3 cartes côte à côte (en colonne sur mobile).
+Chaque carte = 1 avatar avec son portrait-robot.
+
+Structure de chaque carte :
+→ Prénom + situation (ex: "Joël · Salarié 38 ans")
+→ Citation en italique qui décrit sa frustration profonde
+→ Icône simple (pas de photo)
+
+Carte 1 — Joël :
+"Je travaille depuis 10 ans. Mon salaire rentre le 25.
+Le 15 du mois suivant, il est déjà parti.
+Je vois des gens avancer autour de moi — et je ne comprends pas comment."
+
+Carte 2 — Grâce :
+"Je gère tout toute seule. Les enfants, le loyer, les courses.
+J'ai essayé de vendre des trucs sur WhatsApp mais ça n'a pas décollé.
+J'ai besoin d'un système, pas d'une promesse de plus."
+
+Carte 3 — Patient :
+"Mon activité tourne mais je stagne depuis 8 mois.
+Je n'ai ni méthode, ni recrutement, ni croissance.
+Je sens que quelque chose me manque — mais je ne sais pas quoi."
+
+Phrase de bascule sous les 3 cartes (centrée, grande, dorée) :
+"Si tu te reconnais dans l'une de ces situations —
+la suite de cette page a été écrite pour toi."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3 — AGITATION
+(Objectif : rendre le statu quo insupportable)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond bleu marine foncé. Texte blanc. Ambiance sérieuse.
+
+Titre : "Ce que personne ne te dit sur l'argent au Congo"
+
+Contenu : 4 vérités courtes, présentées comme une liste numérotée
+avec icônes d'alerte (⚠️ ou icône rouge simple) :
+
+1. "Un seul salaire, c'est un risque. Pas une sécurité."
+   → 1 imprévu suffit à tout faire s'effondrer.
+
+2. "L'inflation grignote ton pouvoir d'achat chaque année."
+   → Ce que tu gagnais suffisait il y a 3 ans.
+   Aujourd'hui, c'est devenu juste.
+
+3. "Les gens qui s'en sortent ont tous un point commun."
+   → Ils ont construit une deuxième source de revenus.
+   Pas en abandonnant leur travail — en la construisant en parallèle.
+
+4. "Attendre le 'bon moment', c'est choisir de stagner."
+   → Dans 12 mois, tu seras exactement là où tu es aujourd'hui
+   si tu ne changes rien.
+
+Phrase de clôture (centrée, grande) :
+"La question n'est pas si tu dois agir.
+C'est comment agir — avec un système qui fonctionne."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4 — PRÉSENTATION DU MÉCANISME UNIQUE
+(Objectif : introduire la Méthode ARC comme LA solution différenciante)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond blanc. Badge doré centré : "La solution"
+
+Titre : "Présente : La Méthode ARC"
+Sous-titre : "Le seul système de revenus complémentaires conçu
+pour la réalité africaine — pas importé d'Europe ou des USA."
+
+Bloc central (encadré doré) expliquant les 3 piliers en 1 ligne chacun :
+→ A — ACTIONS : Les bonnes actions, dans le bon ordre, au bon moment
+→ R — RÉSULTATS : Des indicateurs clairs pour savoir si tu avances
+→ C — CROISSANCE : Un système qui s'agrandit sans te consumer
+
+Paragraphe court (3 lignes max) :
+"La Méthode ARC n'est pas de la motivation.
+C'est un plan structuré que tu appliques en 30 à 60 minutes par jour,
+même avec un emploi à temps plein."
+
+Différenciateur clé (ligne en italique doré) :
+"Conçu par Coach Alvine YOKA · Testé par des salariés et entrepreneurs
+de Pointe-Noire et Brazzaville."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5 — ÉTAPES DU SYSTÈME
+(Objectif : montrer concrètement ce que le prospect va apprendre/faire)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond blanc cassé. Frise verticale avec ligne connectrice dorée
+entre les étapes (timeline visuelle). Numéros grands et dorés.
+
+Titre de section : "Les 5 étapes pour ton premier revenu complémentaire"
+
+Étape 01 — IDENTIFIER ton opportunité
+"Choisir la bonne activité selon ton profil, ton temps disponible
+et le marché congolais — sans te disperser."
+Résultat attendu : "Tu sais exactement sur quoi te concentrer."
+
+Étape 02 — CONSTRUIRE une offre simple
+"Créer une proposition que tes contacts WhatsApp comprennent
+en 30 secondes — et qui leur donne envie d'agir."
+Résultat attendu : "Tu as une offre claire et un message de vente
+prêt à envoyer."
+
+Étape 03 — LANCER sans publicité payante
+"Utiliser tes contacts, ton réseau Facebook et WhatsApp pour
+générer tes premières ventes sans budget pub."
+Résultat attendu : "Tu réalises ta première vente ou ton
+premier recrutement."
+
+Étape 04 — AUTOMATISER ta prospection
+"Mettre en place des mots-clés WhatsApp, des réponses auto
+et un contenu Facebook qui travaille pour toi."
+Résultat attendu : "Des prospects arrivent même quand
+tu es au bureau."
+
+Étape 05 — SCALER avec un système
+"Dupliquer ce qui fonctionne, construire une équipe ou
+multiplier tes produits pour dépasser 300 000 FCFA/mois."
+Résultat attendu : "Tu as un système — pas juste une activité."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6 — PREUVE SOCIALE
+(Objectif : rendre le résultat crédible et désirable)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond bleu marine. Texte blanc. 3 cartes témoignages.
+
+Titre : "Ce que disent ceux qui ont appliqué la méthode"
+
+Structure de chaque témoignage :
+→ Avatar initiales (cercle doré — pas de photo pour l'instant)
+→ Prénom + ville + situation
+→ Citation entre guillemets (résultat chiffré en FCFA si possible)
+→ Durée : "En X semaines avec la Méthode ARC"
+
+Exemple de structure (à remplir avec de vraies preuves) :
+"Grâce M. · Mère de famille · Pointe-Noire
+'J'ai généré 175 000 FCFA en 3 semaines en suivant les 5 étapes.
+Je n'aurais jamais cru que c'était possible avec mon emploi du temps.'
+→ En 21 jours avec la Méthode ARC"
+
+Sous les témoignages, barre de confiance :
+"[Nombre] personnes ont déjà téléchargé ce guide · Pointe-Noire & Brazzaville"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7 — EMPILAGE DE VALEUR (Value Stacking)
+(Objectif : rendre l'offre gratuite irrésistible)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond blanc. Grand encadré doré central.
+
+Titre : "Ce que tu reçois gratuitement sur WhatsApp"
+
+Liste avec valeur perçue affichée à droite de chaque ligne :
+
+✅ Guide PDF — "Comment Planifier un Mois Exceptionnel"
+   → Valeur : 5 000 FCFA · GRATUIT
+
+✅ Checklist imprimable — Les 30 actions d'un mois exceptionnel
+   → Valeur : 2 000 FCFA · GRATUIT
+
+✅ Mini-formation WhatsApp — 3 messages d'introduction à la Méthode ARC
+   → Valeur : 3 000 FCFA · GRATUIT
+
+✅ Accès au groupe privé — Communauté d'entrepreneurs ARC
+   → Valeur : Exclusif · GRATUIT
+
+Ligne de totalisation (style facture) :
+"Valeur totale : 10 000 FCFA
+Ton investissement aujourd'hui : 0 FCFA"
+
+Ligne de réassurance sous l'encadré :
+"Aucune carte bancaire. Aucun engagement. Reçu en 60 secondes."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8 — LEVER LES OBJECTIONS (FAQ)
+(Objectif : neutraliser les dernières résistances avant le CTA final)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond blanc cassé. Accordéon dépliable (clic pour révéler
+la réponse). Icône + / - dorée.
+
+Titre : "Tu as encore des questions ? Voilà les réponses."
+
+5 objections dans cet ordre stratégique (du plus fréquent au plus bloquant) :
+
+Q1 — "Je n'ai pas le temps, je travaille toute la journée."
+R : "La Méthode ARC est conçue pour 30 à 60 minutes par jour.
+Pause déjeuner, soir, weekend — tu choisis. Des salariés de
+Pointe-Noire l'appliquent exactement dans ces créneaux."
+
+Q2 — "Je ne suis pas technique, je ne sais pas utiliser des outils."
+R : "Zéro compétence technique requise. Si tu sais utiliser
+WhatsApp et Facebook, tu peux appliquer cette méthode
+dès aujourd'hui."
+
+Q3 — "J'ai déjà essayé des trucs qui ne marchaient pas."
+R : "Ce qui ne marchait pas, c'était l'absence de système.
+Pas toi. La Méthode ARC, c'est précisément ce système —
+étape par étape, sans improvisation."
+
+Q4 — "Est-ce que ça marche vraiment avec Mobile Money ?"
+R : "Oui. Airtel Money et MTN Mobile Money sont les canaux
+principaux utilisés dans cette méthode. 100% adapté
+au marché congolais."
+
+Q5 — "C'est vraiment gratuit ? Il y a quoi derrière ?"
+R : "Le guide est 100% gratuit. Après, si tu veux aller plus loin
+avec un accompagnement ou une opportunité business concrète,
+tu seras libre de le choisir — ou pas. Zéro pression."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9 — CTA PRINCIPAL / FORMULAIRE
+(Objectif : convertir — c'est le seul but de cette section)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond bleu marine. Encadré blanc central arrondi.
+C'est la section ancre du bouton Section 1.
+
+Titre (grande taille, doré) :
+"Prêt(e) à construire ton premier revenu complémentaire ?"
+
+Sous-titre :
+"Reçois ton guide gratuit sur WhatsApp en 60 secondes."
+
+2 options de conversion côte à côte (sur desktop) / empilées (mobile) :
+
+OPTION A — Formulaire simple :
+Champ 1 : Prénom (placeholder : "Ton prénom")
+Champ 2 : Numéro WhatsApp avec indicatif (+242)
+Bouton doré pleine largeur :
+"Oui, je veux mon plan de revenus complémentaires →"
+Action : lien mailto ou webhook (à connecter)
+
+OPTION B — WhatsApp direct :
+Bouton vert WhatsApp :
+"Ou envoie le mot REVENU sur WhatsApp →"
+Lien : https://wa.me/[NUMERO]?text=REVENU
+(numéro à compléter)
+
+Sous les boutons — 3 badges de réassurance en ligne :
+🔒 Données privées · ⚡ Reçu en 60 secondes · 🚫 Zéro spam
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10 — PIED DE PAGE / CLÔTURE
+(Objectif : dernière chance de conversion + crédibilité marque)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Design : fond très sombre (#08111A). Texte blanc discret.
+
+Contenu :
+→ Logo / Nom : Coach Alvine YOKA
+→ Tagline : "Ton succès commence aujourd'hui — pas demain."
+→ Lien cliquable WhatsApp (icône verte)
+→ Lien cliquable Facebook
+→ Mention légale simple : "© 2026 Coach Alvine YOKA ·
+   Méthode ARC · Pointe-Noire, Congo-Brazzaville"
+→ Petit bouton CTA répété (dernière chance) :
+   "Recevoir le guide gratuit →" (scroll vers Section 9)
+
+═══════════════════════════════════════════════════════════════
+LOGIQUE DE CONVERSION — RÈGLES GLOBALES
+═══════════════════════════════════════════════════════════════
+
+BOUTONS CTA :
+→ Présents à 3 endroits : Section 1 (haut), Section 7 (milieu),
+  Section 9 (bas). Toujours le même texte. Toujours dorés.
+→ Sticky bar mobile (fixe en bas d'écran sur smartphone) :
+  "Recevoir mon guide gratuit →" visible en permanence.
+
+PROGRESSION PSYCHOLOGIQUE À RESPECTER :
+  Identification → Douleur → Frustration → Espoir →
+  Mécanisme → Preuve → Valeur → Réassurance → Action
+
+MICRO-CONVERSIONS :
+→ Chaque section se termine par 1 phrase de transition
+  qui donne envie de lire la suivante.
+  Exemple fin Section 2 :
+  "Voilà pourquoi la plupart stagnent. Maintenant, parlons solution."
+
+MOBILE-FIRST OBLIGATOIRE :
+→ Texte minimum 16px. Boutons minimum 48px de hauteur.
+  Aucun élément horizontal scrollable.
+  Images optionnelles — le texte seul doit suffire.

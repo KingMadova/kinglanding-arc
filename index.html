@@ -1,0 +1,2116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach Alvine YOKA — Méthode ARC | Ton succès commence aujourd'hui</title>
+    <meta name="description" content="Découvre le système pour générer 150 000 à 400 000 FCFA supplémentaires par mois avec la Méthode ARC.">
+
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ═══════════════════════════════════════════════════════════════
+           CSS RESET & VARIABLES
+           ═══════════════════════════════════════════════════════════════ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Palette de couleurs - Bleu Confiance */
+            --primary: #1E40AF; /* Bleu Royal */
+            --primary-dark: #1E3A8A;
+            --primary-light: #DBEAFE;
+            --accent: #3B82F6; /* Bleu Vif */
+            --accent-soft: rgba(59, 130, 246, 0.1);
+            --bleu-marine: #0F172A;
+            --bleu-marine-fonce: #020617;
+            --blanc-casse: #F8FAFC;
+            --blanc: #FFFFFF;
+            --texte-gris: #64748B;
+            --succes: #10B981;
+
+            /* Espacements */
+            --espacement-xs: 0.5rem;
+            --espacement-sm: 1rem;
+            --espacement-md: 1.5rem;
+            --espacement-lg: 2rem;
+            --espacement-xl: 3rem;
+            --espacement-2xl: 5rem;
+
+            /* Typographie */
+            --police: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--police);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--bleu-marine);
+            background-color: var(--blanc-casse);
+            overflow-x: hidden;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           UTILITAIRES
+           ═══════════════════════════════════════════════════════════════ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--espacement-sm);
+        }
+
+        .texte-centre { text-align: center; }
+        .texte-accent { color: var(--accent); }
+        .texte-blanc { color: var(--blanc); }
+        .texte-gris { color: var(--texte-gris); }
+
+        /* Animations fade-in au scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           BARRE DE PROGRESSION (Scroll Indicator)
+           ═══════════════════════════════════════════════════════════════ */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--primary));
+            z-index: 1000;
+            transition: width 0.1s ease;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           STICKY BAR MOBILE
+           ═══════════════════════════════════════════════════════════════ */
+        .sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--primary);
+            padding: var(--espacement-sm);
+            text-align: center;
+            z-index: 999;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .sticky-bar.visible {
+            transform: translateY(0);
+        }
+
+        .sticky-bar a {
+            display: inline-block;
+            background: var(--blanc);
+            color: var(--primary);
+            font-weight: 600;
+            padding: 0.875rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .sticky-bar a:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           BOUTONS CTA
+           ═══════════════════════════════════════════════════════════════ */
+        .btn-cta {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--blanc);
+            font-weight: 700;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(30, 64, 175, 0.3);
+        }
+
+        .btn-cta:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(30, 64, 175, 0.4);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: var(--blanc);
+        }
+
+        .btn-whatsapp:hover {
+            background: #1da851;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           NAVIGATION
+           ═══════════════════════════════════════════════════════════════ */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 998;
+            padding: var(--espacement-sm) 0;
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            padding: var(--espacement-xs) 0;
+            background: var(--bleu-marine-fonce);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--blanc);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--espacement-lg);
+        }
+
+        .nav-links a {
+            color: var(--blanc);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a.texte-accent {
+            color: var(--accent);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 1 — ACCROCHE (Hero)
+           ═══════════════════════════════════════════════════════════════ */
+        .hero {
+            min-height: 100vh;
+            background: radial-gradient(circle at 70% 30%, var(--primary-dark) 0%, var(--bleu-marine) 100%);
+            display: flex;
+            align-items: center;
+            padding: var(--espacement-2xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: var(--espacement-2xl);
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            text-align: left;
+            max-width: 100%;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent-soft);
+            color: var(--accent);
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: var(--espacement-lg);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+            color: var(--blanc);
+            margin-bottom: var(--espacement-md);
+            line-height: 1.1;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+            display: block;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: var(--espacement-lg);
+            font-weight: 400;
+            max-width: 600px;
+        }
+
+        .hero-image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-profile {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 30px;
+            object-fit: cover;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .hero-profile:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-image-container::after {
+            content: '';
+            position: absolute;
+            inset: -20px;
+            border: 2px solid var(--accent);
+            border-radius: 40px;
+            opacity: 0.3;
+            z-index: -1;
+            transform: rotate(3deg);
+        }
+
+        .hero-proof {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.5);
+            font-style: italic;
+            margin-top: var(--espacement-md);
+        }
+
+        .hero-cta {
+            margin-bottom: 0;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--accent);
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-15px); }
+            60% { transform: translateX(-50%) translateY(-8px); }
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 2 — MIROIR DE LA DOULEUR
+           ═══════════════════════════════════════════════════════════════ */
+        .pain-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--blanc-casse);
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: var(--espacement-xl);
+            text-align: center;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--espacement-lg);
+            margin-bottom: var(--espacement-xl);
+        }
+
+        .pain-card {
+            background: var(--blanc);
+            border-radius: 20px;
+            padding: var(--espacement-lg);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .pain-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+        }
+
+        .pain-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--espacement-md);
+            font-size: 1.5rem;
+        }
+
+        .pain-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: var(--espacement-sm);
+        }
+
+        .pain-card blockquote {
+            font-style: italic;
+            color: var(--texte-gris);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .pain-card blockquote::before {
+            content: '"';
+            font-size: 3rem;
+            color: var(--accent);
+            line-height: 0;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .pain-cta {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .pain-cta::before {
+            content: '↓ ';
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 3 — AGITATION
+           ═══════════════════════════════════════════════════════════════ */
+        .agitation-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--bleu-marine-fonce);
+        }
+
+        .agitation-section .section-title {
+            color: var(--blanc);
+        }
+
+        .verite-list {
+            max-width: 700px;
+            margin: 0 auto var(--espacement-xl);
+        }
+
+        .verite-item {
+            display: flex;
+            gap: var(--espacement-md);
+            margin-bottom: var(--espacement-lg);
+            align-items: flex-start;
+        }
+
+        .verite-number {
+            flex-shrink: 0;
+            width: 50px;
+            height: 50px;
+            background: var(--accent);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+
+        .verite-content h4 {            color: var(--blanc);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .verite-content p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+        }
+
+        .agitation-closing {
+            text-align: center;
+            color: var(--blanc);
+            font-size: 1.1rem;
+            font-weight: 500;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 4 — PRÉSENTATION ARC
+           ═══════════════════════════════════════════════════════════════ */
+        .arc-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--blanc);
+        }
+
+        .arc-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--blanc);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .arc-subtitle {
+            font-size: 1.1rem;
+            color: var(--texte-gris);
+            margin-bottom: var(--espacement-xl);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .arc-box {
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05), rgba(59, 130, 246, 0.05));
+            border: 2px solid var(--primary-light);
+            border-radius: 20px;
+            padding: var(--espacement-xl);
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .arc-pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--espacement-lg);
+        }
+
+        .arc-pillar {
+            text-align: center;
+        }
+
+        .arc-pillar-letter {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 0 auto var(--espacement-sm);
+        }
+
+        .arc-pillar h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .arc-pillar p {
+            font-size: 0.9rem;
+            color: var(--texte-gris);
+        }
+
+        .arc-description {
+            text-align: center;
+            font-size: 1rem;
+            color: var(--bleu-marine);
+            max-width: 600px;
+            margin: 0 auto var(--espacement-lg);
+            line-height: 1.7;
+        }
+
+        .arc-differentiator {
+            text-align: center;
+            font-style: italic;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 5 — ÉTAPES DU SYSTÈME (Timeline)
+           ═══════════════════════════════════════════════════════════════ */
+        .etapes-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--blanc-casse);
+        }
+
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--primary-light);
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: var(--espacement-lg);
+            margin-bottom: var(--espacement-xl);
+            position: relative;
+        }
+        .timeline-number {
+            flex-shrink: 0;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            z-index: 1;
+            position: relative;
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: var(--blanc);
+            border-radius: 15px;
+            padding: var(--espacement-lg);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--primary-light);
+        }
+
+        .timeline-content h4 {
+            color: var(--primary);
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content p {
+            color: var(--texte-gris);
+            font-size: 0.95rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .timeline-result {
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 6 — PREUVE SOCIALE
+           ═══════════════════════════════════════════════════════════════ */
+        .testimonials-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--bleu-marine);
+        }
+
+        .testimonials-section .section-title {
+            color: var(--blanc);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--espacement-lg);
+            margin-bottom: var(--espacement-xl);
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: var(--espacement-lg);
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            background: var(--accent);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: var(--espacement-sm);
+        }
+
+        .testimonial-card h4 {
+            color: var(--blanc);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-card .situation {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+            margin-bottom: var(--espacement-sm);
+        }
+
+        .testimonial-card blockquote {
+            color: var(--blanc);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: var(--espacement-sm);
+            line-height: 1.7;
+        }
+
+        .testimonial-card blockquote::before {
+            content: '"';
+            color: var(--accent);
+            font-size: 2rem;
+        }
+
+        .testimonial-duration {
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .social-proof-bar {
+            text-align: center;
+            color: var(--blanc);
+            font-size: 1rem;
+        }
+
+        .social-proof-bar span {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 7 — EMPILAGE DE VALEUR
+           ═══════════════════════════════════════════════════════════════ */
+        .value-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--blanc);
+        }
+
+        .value-box {
+            background: var(--blanc);
+            border: 2px solid var(--primary-light);
+            border-radius: 25px;
+            padding: var(--espacement-xl);
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .value-list {
+            list-style: none;
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .value-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--espacement-md) 0;
+            border-bottom: 1px solid var(--primary-light);
+            transition: transform 0.2s ease;
+        }
+
+        .value-item:hover {
+            transform: translateX(10px);
+        }
+
+        .value-item:last-child {
+            border-bottom: none;
+        }
+
+        .value-item-left {
+            display: flex;
+            align-items: center;
+            gap: var(--espacement-sm);
+        }
+
+        .value-check {
+            width: 30px;
+            height: 30px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blanc);
+            font-weight: 700;
+        }
+
+        .value-name {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .value-price {
+            text-align: right;
+        }
+
+        .value-tag {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .value-free {
+            color: var(--succes);
+            font-weight: 700;
+        }
+
+        .value-total {
+            background: var(--primary);
+            color: var(--blanc);
+            padding: var(--espacement-md) var(--espacement-lg);
+            border-radius: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--espacement-md);
+        }
+
+        .value-total-label {
+            font-size: 1rem;
+        }
+
+        .value-total-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .value-total-price span {
+            color: var(--accent);
+        }
+
+        .value-reassurance {
+            text-align: center;
+            color: var(--texte-gris);
+            font-size: 0.9rem;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 8 — FAQ (Accordéon)
+           ═══════════════════════════════════════════════════════════════ */
+        .faq-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--blanc-casse);
+        }
+
+        .faq-list {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--blanc);
+            border-radius: 15px;
+            margin-bottom: var(--espacement-sm);
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .faq-item.active {
+            border-color: var(--primary-light);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: var(--espacement-md) var(--espacement-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: var(--police);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--primary);
+            text-align: left;
+            transition: background 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--primary-light);
+        }
+
+        .faq-icon {
+            width: 30px;
+            height: 30px;
+            background: var(--primary);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 var(--espacement-lg) var(--espacement-md);
+            color: var(--texte-gris);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 9 — FORMULAIRE CTA
+           ═══════════════════════════════════════════════════════════════ */
+        .cta-section {
+            padding: var(--espacement-2xl) 0;
+            background: var(--bleu-marine);
+        }
+
+        .cta-box {
+            background: var(--blanc);
+            border-radius: 30px;
+            padding: var(--espacement-2xl);
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--primary-light);
+        }
+
+        .cta-title {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: var(--espacement-sm);
+        }
+
+        .cta-subtitle {
+            color: var(--texte-gris);
+            margin-bottom: var(--espacement-2xl);
+            font-size: 1.1rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .form-options {
+            display: grid;
+            gap: var(--espacement-xl);
+            align-items: center;
+        }
+
+        @media (min-width: 769px) {
+            .form-options {
+                grid-template-columns: 1fr auto 1fr;
+            }
+            
+            .form-divider {
+                flex-direction: column;
+                height: 100%;
+                width: 1px;
+                background: var(--primary-light);
+            }
+
+            .form-divider::before,
+            .form-divider::after {
+                display: none;
+            }
+        }
+
+        .form-group {
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--primary-light);
+            border-radius: 12px;
+            font-family: var(--police);
+            font-size: 1rem;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1.25rem;
+            font-size: 1.1rem;
+        }
+
+        .form-success {
+            display: none;
+            background: #ecfdf5;
+            border: 2px solid var(--succes);
+            color: #065f46;
+            padding: var(--espacement-lg);
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .form-success.visible {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .form-divider {
+            display: flex;
+            align-items: center;
+            gap: var(--espacement-md);
+            color: var(--texte-gris);
+            font-size: 0.9rem;
+        }
+
+        .form-divider::before,
+        .form-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--primary-light);
+        }
+
+        .reassurance-badges {
+            display: flex;
+            justify-content: center;
+            gap: var(--espacement-md);
+            margin-top: var(--espacement-lg);
+            flex-wrap: wrap;
+        }
+
+        .reassurance-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--texte-gris);
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION 10 — PIED DE PAGE
+           ═══════════════════════════════════════════════════════════════ */
+        .footer {
+            background: var(--bleu-marine-fonce);
+            padding: var(--espacement-xl) 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--blanc);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            color: var(--accent);
+            font-size: 0.95rem;
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: var(--espacement-md);
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .footer-social a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .footer-social a:hover {
+            background: var(--accent);
+            transform: scale(1.1);
+        }
+
+        .footer-social svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--blanc);
+        }
+
+        .footer-social a:hover svg {
+            fill: var(--bleu-marine-fonce);
+        }
+
+        .footer-legal {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+            margin-bottom: var(--espacement-lg);
+        }
+
+        .footer-cta {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bleu-marine-fonce);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+            margin-top: var(--espacement-md);
+        }
+
+        .footer-cta:hover {
+            background: var(--primary-light);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           BACK TO TOP
+           ═══════════════════════════════════════════════════════════════ */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--blanc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            z-index: 3000; /* Higher than modal and everything else */
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border: none;
+            cursor: pointer;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            background: var(--primary-dark);
+        }
+
+        @media (max-width: 768px) {
+            .back-to-top {
+                bottom: 90px; /* Above sticky bar */
+                right: 20px;
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           MODAL MENTIONS LÉGALES
+           ═══════════════════════════════════════════════════════════════ */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(2, 6, 23, 0.9);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--espacement-sm);
+        }
+
+        .modal.visible {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--blanc);
+            width: 100%;
+            max-width: 600px;
+            max-height: 80vh;
+            border-radius: 20px;
+            padding: var(--espacement-xl);
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            height: 30px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .modal-title {
+            color: var(--primary);
+            margin-bottom: var(--espacement-md);
+        }
+
+        .modal-body {
+            font-size: 0.9rem;
+            color: var(--texte-gris);
+        }
+
+        .disclaimer-text {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.4);
+            max-width: 800px;
+            margin: var(--espacement-lg) auto 0;
+            line-height: 1.4;
+        }
+
+        .footer-links {
+            margin-top: var(--espacement-md);
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: underline;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+
+        /* ═══════════════════════════════════════════════════════════════
+           RESPONSIVE (Mobile-First)
+           ═══════════════════════════════════════════════════════════════ */
+        @media (max-width: 768px) {
+            body {
+                padding-bottom: 80px; /* Espace pour sticky bar */
+            }
+
+            .hero {
+                padding: calc(var(--espacement-xl) + 60px) 0 var(--espacement-xl);
+                min-height: auto;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: var(--espacement-xl);
+                text-align: center;
+            }
+
+            .hero-content {
+                text-align: center;
+                order: 1;
+            }
+
+            .hero-image-container {
+                order: 2;
+            }
+
+            .hero-profile {
+                max-width: 300px;
+                border-radius: 20px;
+            }
+
+            .hero-subtitle {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                flex-direction: column;
+                gap: var(--espacement-sm);
+                padding-left: 50px;
+            }
+
+            .timeline-number {
+                position: absolute;
+                left: -5px;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .value-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+
+            .value-price {
+                text-align: left;
+            }
+
+            .cta-box {
+                padding: var(--espacement-lg);
+            }
+
+            .reassurance-badges {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .timeline-item {
+                flex-direction: row;
+                gap: var(--espacement-lg);
+            }
+
+            .timeline::before {
+                left: 24px;
+            }
+
+            .timeline-number {
+                position: relative;
+                flex-shrink: 0;
+            }
+
+            .value-item {
+                flex-direction: row;
+            }
+
+            .value-price {
+                text-align: right;
+                min-width: 150px;
+            }
+
+            .form-options {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-divider {
+                grid-column: span 2;
+            }
+
+            .reassurance-badges {
+                grid-column: span 2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Barre de progression -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Coach Alvine <span>YOKA</span></a>
+            <nav class="nav-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#methode">Méthode</a>
+                <a href="#temoignages">Témoignages</a>
+                <a href="#faq">FAQ</a>
+                <a href="#formulaire" class="texte-accent">Commencer</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sticky Bar Mobile -->
+    <div class="sticky-bar" id="stickyBar">
+        <a href="#formulaire">Recevoir mon guide gratuit →</a>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" id="backToTop">↑</a>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 1 — ACCROCHE (Hero)
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="hero" id="accueil">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <div class="hero-badge">Méthode ARC · Confiance & Résultats</div>
+
+                <h1>Salarié, mère de famille, entrepreneur :<br><span>Tu mérites plus qu'un seul salaire.</span></h1>
+
+                <p class="hero-subtitle">Découvre le système utilisé au Congo pour générer 150 000 à 400 000 FCFA supplémentaires par mois sans quitter ton emploi.</p>
+
+                <div class="hero-cta">
+                    <a href="#formulaire" class="btn-cta">Je veux mon plan de revenus →</a>
+                </div>
+
+                <p class="hero-proof">Guide gratuit · Reçu sur WhatsApp en 60 secondes</p>
+            </div>
+
+            <div class="hero-image-container fade-in">
+                <img src="imgs/profil.png" alt="Coach Alvine YOKA" class="hero-profile">
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 2 — MIROIR DE LA DOULEUR
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="pain-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Te reconnais-tu dans l'une de ces situations ?</h2>
+
+            <div class="cards-grid">
+                <div class="pain-card fade-in">
+                    <div class="pain-icon">👨</div>
+                    <h3>Joël · Salarié 38 ans</h3>
+                    <blockquote>Je travaille depuis 10 ans. Mon salaire rentre le 25. Le 15 du mois suivant, il est déjà parti. Je vois des gens avancer autour de moi — et je ne comprends pas comment.</blockquote>
+                </div>
+
+                <div class="pain-card fade-in">
+                    <div class="pain-icon">👩</div>
+                    <h3>Grâce · Mère de famille</h3>
+                    <blockquote>Je gère tout toute seule. Les enfants, le loyer, les courses. J'ai essayé de vendre des trucs sur WhatsApp mais ça n'a pas décollé. J'ai besoin d'un système, pas d'une promesse de plus.</blockquote>
+                </div>
+
+                <div class="pain-card fade-in">
+                    <div class="pain-icon">👨‍💼</div>
+                    <h3>Patient · Entrepreneur</h3>
+                    <blockquote>Mon activité tourne mais je stagne depuis 8 mois. Je n'ai ni méthode, ni recrutement, ni croissance. Je sens que quelque chose me manque — mais je ne sais pas quoi.</blockquote>
+                </div>
+            </div>
+
+            <p class="pain-cta fade-in">Si tu te reconnais dans l'une de ces situations — la suite de cette page a été écrite pour toi.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 3 — AGITATION
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="agitation-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Ce que personne ne te dit sur l'argent au Congo</h2>
+
+            <div class="verite-list">
+                <div class="verite-item fade-in">
+                    <div class="verite-number">1</div>
+                    <div class="verite-content">
+                        <h4>Un seul salaire, c'est un risque. Pas une sécurité.</h4>
+                        <p>1 imprévu suffit à tout faire s'effondrer.</p>
+                    </div>
+                </div>
+
+                <div class="verite-item fade-in">
+                    <div class="verite-number">2</div>
+                    <div class="verite-content">
+                        <h4>L'inflation grignote ton pouvoir d'achat chaque année.</h4>
+                        <p>Ce que tu gagnais suffisait il y a 3 ans. Aujourd'hui, c'est devenu juste.</p>
+                    </div>
+                </div>
+
+                <div class="verite-item fade-in">
+                    <div class="verite-number">3</div>
+                    <div class="verite-content">
+                        <h4>Les gens qui s'en sortent ont tous un point commun.</h4>
+                        <p>Ils ont construit une deuxième source de revenus. Pas en abandonnant leur travail — en la construisant en parallèle.</p>
+                    </div>
+                </div>
+
+                <div class="verite-item fade-in">
+                    <div class="verite-number">4</div>
+                    <div class="verite-content">
+                        <h4>Attendre le 'bon moment', c'est choisir de stagner.</h4>
+                        <p>Dans 12 mois, tu seras exactement là où tu es aujourd'hui si tu ne changes rien.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="agitation-closing fade-in">La question n'est pas si tu dois agir. C'est comment agir — avec un système qui fonctionne.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 4 — PRÉSENTATION MÉTHODE ARC
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="arc-section" id="methode">
+        <div class="container">
+            <div class="arc-badge fade-in">La solution</div>
+
+            <h2 class="section-title fade-in">Présente : La Méthode ARC</h2>
+
+            <p class="arc-subtitle fade-in">Le seul système de revenus complémentaires conçu pour la réalité africaine — pas importé d'Europe ou des USA.</p>
+
+            <div class="arc-box fade-in">
+                <div class="arc-pillars">
+                    <div class="arc-pillar">
+                        <div class="arc-pillar-letter">A</div>
+                        <h4>ACTIONS</h4>
+                        <p>Les bonnes actions, dans le bon ordre, au bon moment</p>
+                    </div>
+
+                    <div class="arc-pillar">
+                        <div class="arc-pillar-letter">R</div>
+                        <h4>RÉSULTATS</h4>
+                        <p>Des indicateurs clairs pour savoir si tu avances</p>
+                    </div>
+
+                    <div class="arc-pillar">
+                        <div class="arc-pillar-letter">C</div>
+                        <h4>CROISSANCE</h4>
+                        <p>Un système qui s'agrandit sans te consumer</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="arc-description fade-in">La Méthode ARC n'est pas de la motivation. C'est un plan structuré que tu appliques en 30 à 60 minutes par jour, même avec un emploi à temps plein.</p>
+
+            <p class="arc-differentiator fade-in">Conçu par Coach Alvine YOKA · Testé par des salariés et entrepreneurs de Pointe-Noire et Brazzaville.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 5 — ÉTAPES DU SYSTÈME
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="etapes-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Les 5 étapes pour ton premier revenu complémentaire</h2>
+
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <h4>IDENTIFIER ton opportunité</h4>
+                        <p>Choisir la bonne activité selon ton profil, ton temps disponible et le marché congolais — sans te disperser.</p>
+                        <div class="timeline-result">✓ Tu sais exactement sur quoi te concentrer.</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <h4>CONSTRUIRE une offre simple</h4>
+                        <p>Créer une proposition que tes contacts WhatsApp comprennent en 30 secondes — et qui leur donne envie d'agir.</p>
+                        <div class="timeline-result">✓ Tu as une offre claire et un message de vente prêt à envoyer.</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <h4>LANCER sans publicité payante</h4>
+                        <p>Utiliser tes contacts, ton réseau Facebook et WhatsApp pour générer tes premières ventes sans budget pub.</p>
+                        <div class="timeline-result">✓ Tu réalises ta première vente ou ton premier recrutement.</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <h4>AUTOMATISER ta prospection</h4>
+                        <p>Mettre en place des mots-clés WhatsApp, des réponses auto et un contenu Facebook qui travaille pour toi.</p>
+                        <div class="timeline-result">✓ Des prospects arrivent même quand tu es au bureau.</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-content">
+                        <h4>SCALER avec un système</h4>
+                        <p>Dupliquer ce qui fonctionne, construire une équipe ou multiplier tes produits pour dépasser 300 000 FCFA/mois.</p>
+                        <div class="timeline-result">✓ Tu as un système — pas juste une activité.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 6 — PREUVE SOCIALE
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="testimonials-section" id="temoignages">
+        <div class="container">
+            <h2 class="section-title fade-in">Ce que disent ceux qui ont appliqué la méthode</h2>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-avatar">GM</div>
+                    <h4>Grâce M.</h4>
+                    <p class="situation">Mère de famille · Pointe-Noire</p>
+                    <blockquote>J'ai généré 175 000 FCFA en 3 semaines en suivant les 5 étapes. Je n'aurais jamais cru que c'était possible avec mon emploi du temps.</blockquote>
+                    <span class="testimonial-duration">→ En 21 jours avec la Méthode ARC</span>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-avatar">JT</div>
+                    <h4>Jean-Marc T.</h4>
+                    <p class="situation">Salarié · Brazzaville</p>
+                    <blockquote>Grâce à la méthode, j'ai lancé ma micro-entreprise en parallèle de mon travail. Je touche maintenant 200 000 FCFA/mois en plus de mon salaire.</blockquote>
+                    <span class="testimonial-duration">→ En 6 semaines avec la Méthode ARC</span>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-avatar">FN</div>
+                    <h4>Fabrice N.</h4>
+                    <p class="situation">Entrepreneur · Pointe-Noire</p>
+                    <blockquote>Je stagnais depuis des mois. Les étapes m'ont donné une méthode claire. Mon chiffre d'affaires a augmenté de 40% en 2 mois.</blockquote>
+                    <span class="testimonial-duration">→ En 8 semaines avec la Méthode ARC</span>
+                </div>
+            </div>
+
+            <p class="social-proof-bar fade-in"><span>+500</span> personnes ont déjà téléchargé ce guide · Pointe-Noire & Brazzaville</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 7 — EMPILAGE DE VALEUR
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="value-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Ce que tu reçois gratuitement sur WhatsApp</h2>
+
+            <div class="value-box fade-in">
+                <ul class="value-list">
+                    <li class="value-item">
+                        <div class="value-item-left">
+                            <div class="value-check">✓</div>
+                            <span class="value-name">Guide PDF — "Comment Planifier un Mois Exceptionnel"</span>
+                        </div>
+                        <div class="value-price">
+                            <span class="value-tag">5 000 FCFA</span> · <span class="value-free">GRATUIT</span>
+                        </div>
+                    </li>
+
+                    <li class="value-item">
+                        <div class="value-item-left">
+                            <div class="value-check">✓</div>
+                            <span class="value-name">Checklist imprimable — Les 30 actions d'un mois exceptionnel</span>
+                        </div>
+                        <div class="value-price">
+                            <span class="value-tag">2 000 FCFA</span> · <span class="value-free">GRATUIT</span>
+                        </div>
+                    </li>
+
+                    <li class="value-item">
+                        <div class="value-item-left">
+                            <div class="value-check">✓</div>
+                            <span class="value-name">Mini-formation WhatsApp — 3 messages d'introduction à la Méthode ARC</span>
+                        </div>
+                        <div class="value-price">
+                            <span class="value-tag">3 000 FCFA</span> · <span class="value-free">GRATUIT</span>
+                        </div>
+                    </li>
+
+                    <li class="value-item">
+                        <div class="value-item-left">
+                            <div class="value-check">✓</div>
+                            <span class="value-name">Accès au groupe privé — Communauté d'entrepreneurs ARC</span>
+                        </div>
+                        <div class="value-price">
+                            <span class="value-free">Exclusif · GRATUIT</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="value-total">
+                    <span class="value-total-label">Valeur totale :</span>
+                    <span class="value-total-price">10 000 FCFA <span>→ 0 FCFA</span></span>
+                </div>
+
+                <p class="value-reassurance">Aucune carte bancaire. Aucun engagement. Reçu en 60 secondes.</p>
+            </div>
+
+            <div class="texte-centre fade-in" style="margin-top: var(--espacement-lg);">
+                <a href="#formulaire" class="btn-cta">Je veux accéder à tout ça gratuitement →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 8 — FAQ
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title fade-in">Tu as encore des questions ? Voilà les réponses.</h2>
+
+            <div class="faq-list">
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        Je n'ai pas le temps, je travaille toute la journée.
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">La Méthode ARC est conçue pour 30 à 60 minutes par jour. Pause déjeuner, soir, weekend — tu choisis. Des salariés de Pointe-Noire l'appliquent exactement dans ces créneaux.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        Je ne suis pas technique, je ne sais pas utiliser des outils.
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Zéro compétence technique requise. Si tu sais utiliser WhatsApp et Facebook, tu peux appliquer cette méthode dès aujourd'hui.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        J'ai déjà essayé des trucs qui ne marchaient pas.
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Ce qui ne marchait pas, c'était l'absence de système. Pas toi. La Méthode ARC, c'est précisément ce système — étape par étape, sans improvisation.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        Est-ce que ça marche vraiment avec Mobile Money ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Oui. Airtel Money et MTN Mobile Money sont les canaux principaux utilisés dans cette méthode. 100% adapté au marché congolais.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <button class="faq-question">
+                        C'est vraiment gratuit ? Il y a quoi derrière ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Le guide est 100% gratuit. Après, si tu veux aller plus loin avec un accompagnement ou une opportunité business concrète, tu seras libre de le choisir — ou pas. Zéro pression.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 9 — FORMULAIRE CTA
+         ═══════════════════════════════════════════════════════════ -->
+    <section class="cta-section" id="formulaire">
+        <div class="container">
+            <div class="cta-box fade-in">
+                <h2 class="cta-title">Prêt(e) à construire ton premier revenu complémentaire ?</h2>
+                <p class="cta-subtitle">Reçois ton guide gratuit sur WhatsApp en 60 secondes.</p>
+
+                <div id="successMessage" class="form-success">
+                    <h3>✅ C'est en route !</h3>
+                    <p>Ton message a été préparé. Clique sur le bouton "Ouvrir WhatsApp" si la fenêtre ne s'est pas ouverte automatiquement.</p>
+                    <a href="#" id="retryWhatsapp" class="btn-cta" style="margin-top: 1rem;">Ouvrir WhatsApp →</a>
+                </div>
+
+                <div class="form-options" id="formOptions">
+                    <!-- Option A : Formulaire -->
+                    <form id="leadForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="prenom">Ton prénom</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="whatsapp">Numéro WhatsApp</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="+242 06..." required pattern="\+242[0-9]{9}">
+                        </div>
+
+                        <button type="submit" class="btn-cta form-submit">Recevoir mon guide sur WhatsApp →</button>
+                    </form>
+
+                    <div class="form-divider">ou</div>
+
+                    <!-- Option B : WhatsApp direct -->
+                    <a href="https://wa.me/242069593000?text=Bonjour%20Coach%20Alvine%2C%20je%20souhaite%20recevoir%20mon%20guide%20gratuit%20pour%20g%C3%A9n%C3%A9rer%20un%20revenu%20compl%C3%A9mentaire." target="_blank" class="btn-cta btn-whatsapp form-submit" style="text-align: center;">
+                        Ou envoie un message sur WhatsApp →
+                    </a>
+                </div>
+
+                <div class="reassurance-badges">
+                    <span class="reassurance-badge">🔒 Données privées</span>
+                    <span class="reassurance-badge">⚡ Reçu en 60 secondes</span>
+                    <span class="reassurance-badge">🚫 Zéro spam</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 10 — PIED DE PAGE
+         ═══════════════════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">Coach Alvine YOKA</div>
+            <p class="footer-tagline">Ton succès commence aujourd'hui — pas demain.</p>
+
+            <div class="footer-social">
+                <a href="https://wa.me/242069593000" target="_blank" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61577007987515" target="_blank" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+            </div>
+
+            <p class="footer-legal">© 2026 Coach Alvine YOKA · Méthode ARC · Pointe-Noire, Congo-Brazzaville</p>
+
+            <div class="footer-links">
+                <a id="openModal">Mentions Légales & Politique de Confidentialité</a>
+            </div>
+
+            <p class="disclaimer-text">
+                Ce site ne fait pas partie du site web de Facebook ou de Meta Platforms, Inc. En outre, ce site n'est PAS approuvé par Facebook de quelque manière que ce soit. FACEBOOK est une marque commerciale de META PLATFORMS, Inc. Ce site n'est pas non plus affilié à TikTok, Bytedance ou Google. Les résultats mentionnés sont des témoignages réels mais ne garantissent pas des résultats identiques pour tous.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal Mentions Légales -->
+    <div class="modal" id="legalModal">
+        <div class="modal-content">
+            <div class="modal-close" id="closeModal">×</div>
+            <h2 class="modal-title">Mentions Légales</h2>
+            <div class="modal-body">
+                <h3>1. Présentation</h3>
+                <p>Le site est édité par Coach Alvine YOKA, spécialisé en accompagnement entrepreneurial et développement de revenus complémentaires.</p>
+                
+                <h3 style="margin-top:1rem">2. Propriété intellectuelle</h3>
+                <p>La "Méthode ARC" et l'ensemble des contenus (textes, images, vidéos) sont la propriété exclusive de Coach Alvine YOKA.</p>
+
+                <h3 style="margin-top:1rem">3. Protection des données</h3>
+                <p>Les informations collectées via le formulaire (Prénom, Numéro WhatsApp) sont utilisées exclusivement pour l'envoi du guide gratuit et la communication liée à la Méthode ARC. Elles ne sont jamais revendues à des tiers.</p>
+
+                <h3 style="margin-top:1rem">4. Clause de non-responsabilité</h3>
+                <p>Les gains financiers mentionnés sur ce site sont des exemples basés sur des résultats réels de clients. Le succès dépend du travail, de la discipline et de l'application de chaque individu.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         JAVASCRIPT
+         ═══════════════════════════════════════════════════════════ -->
+    <script>
+        /**
+         * Landing Page Coach Alvine YOKA - Méthode ARC
+         * Script vanilla JavaScript pour les interactions
+         */
+
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // ═══════════════════════════════════════════════════════
+            // BARRE DE PROGRESSION AU SCROLL
+            // ═══════════════════════════════════════════════════════
+            const progressBar = document.getElementById('progressBar');
+            const header = document.getElementById('header');
+
+            window.addEventListener('scroll', function() {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPercent = (scrollTop / docHeight) * 100;
+                progressBar.style.width = scrollPercent + '%';
+
+                // Gestion du header au scroll
+                if (scrollTop > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // STICKY BAR MOBILE (apparaît après 50% du scroll)
+            // ═══════════════════════════════════════════════════════
+            const stickyBar = document.getElementById('stickyBar');
+            const backToTop = document.getElementById('backToTop');
+
+            window.addEventListener('scroll', function() {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPercent = (scrollTop / docHeight) * 100;
+
+                if (scrollPercent > 30) {
+                    stickyBar.classList.add('visible');
+                    backToTop.classList.add('visible');
+                } else {
+                    stickyBar.classList.remove('visible');
+                    backToTop.classList.remove('visible');
+                }
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // ANIMATIONS FADE-IN AU SCROLL (Intersection Observer)
+            // ═══════════════════════════════════════════════════════
+            const fadeElements = document.querySelectorAll('.fade-in');
+
+            const fadeObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Une fois visible, on n'a plus besoin de l'observer
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1, // Déclenche quand 10% de l'élément est visible
+                rootMargin: '0px 0px -50px 0px' // Déclenche légèrement avant
+            });
+
+            fadeElements.forEach(function(el) {
+                fadeObserver.observe(el);
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // ACCORDÉON FAQ
+            // ═══════════════════════════════════════════════════════
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(function(item) {
+                const question = item.querySelector('.faq-question');
+
+                question.addEventListener('click', function() {
+                    // Fermer les autres items
+                    faqItems.forEach(function(otherItem) {
+                        if (otherItem !== item && otherItem.classList.contains('active')) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+
+                    // Toggle l'item actuel
+                    item.classList.toggle('active');
+                });
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // FORMULAIRE - Validation et soumission
+            // ═══════════════════════════════════════════════════════
+            const leadForm = document.getElementById('leadForm');
+            const successMessage = document.getElementById('successMessage');
+            const formOptions = document.getElementById('formOptions');
+            const retryWhatsapp = document.getElementById('retryWhatsapp');
+
+            leadForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const prenom = document.getElementById('prenom').value.trim();
+                const whatsapp = document.getElementById('whatsapp').value.trim();
+
+                // Validation simple
+                if (!prenom || !whatsapp) {
+                    alert('Veuillez remplir tous les champs.');
+                    return;
+                }
+
+                // Validation du numéro (doit commencer par +242)
+                if (!whatsapp.match(/^\+242[0-9]{9}$/)) {
+                    alert('Veuillez entrer un numéro WhatsApp valide (ex: +242 06...).');
+                    return;
+                }
+
+                // Construction du message WhatsApp
+                const message = encodeURIComponent(
+                    `Bonjour, je suis ${prenom} et je souhaite recevoir le guide gratuit de la Méthode ARC. Mon numéro WhatsApp : ${whatsapp}`
+                );
+
+                const waUrl = 'https://wa.me/242069593000?text=' + message;
+
+                // Afficher le message de succès
+                formOptions.style.display = 'none';
+                successMessage.classList.add('visible');
+                retryWhatsapp.href = waUrl;
+
+                // Ouvrir WhatsApp
+                window.open(waUrl, '_blank');
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // BACK TO TOP FUNCTIONALITY
+            // ═══════════════════════════════════════════════════════
+            backToTop.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // SMOOTH SCROLL POUR LES LIENS INTERNES
+            // ═══════════════════════════════════════════════════════
+            document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // MODAL MENTIONS LÉGALES
+            // ═══════════════════════════════════════════════════════
+            const legalModal = document.getElementById('legalModal');
+            const openModal = document.getElementById('openModal');
+            const closeModal = document.getElementById('closeModal');
+
+            openModal.addEventListener('click', function() {
+                legalModal.classList.add('visible');
+                document.body.style.overflow = 'hidden'; // Bloquer le scroll
+            });
+
+            closeModal.addEventListener('click', function() {
+                legalModal.classList.remove('visible');
+                document.body.style.overflow = ''; // Réactiver le scroll
+            });
+
+            // Fermer en cliquant à l'extérieur
+            legalModal.addEventListener('click', function(e) {
+                if (e.target === legalModal) {
+                    legalModal.classList.remove('visible');
+                    document.body.style.overflow = '';
+                }
+            });
+
+            // ═══════════════════════════════════════════════════════
+            // ANALYTICS - Tracking des clics CTA (optionnel)
+            // ═══════════════════════════════════════════════════════
+            const ctaButtons = document.querySelectorAll('.btn-cta');
+
+            ctaButtons.forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    // Log pour le debugging
+                    console.log('CTA cliqué :', this.textContent.trim());
+
+                    // Optionnel : envoyer à Google Analytics ou autre service
+                    // gtag('event', 'cta_click', { 'event_category': 'conversion' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
